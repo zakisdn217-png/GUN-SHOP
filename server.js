@@ -8,6 +8,7 @@ const bcrypt = require('bcryptjs');
 const helmet = require('helmet');
 const cors = require('cors');
 const path = require('path');
+const MongoStore = require('connect-mongo');
 
 const app = express();
 
@@ -83,7 +84,8 @@ app.use(session({
   secret: process.env.SESSION_SECRET || 'secret',
   resave: false,
   saveUninitialized: false,
-  cookie: { maxAge: 7 * 24 * 60 * 60 * 1000 } // 7 أيام
+  store: MongoStore.create({ mongoUrl: process.env.MONGODB_URI }),
+  cookie: { maxAge: 7 * 24 * 60 * 60 * 1000 }
 }));
 app.use(passport.initialize());
 app.use(passport.session());
