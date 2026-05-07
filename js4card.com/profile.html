@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>حسابي | Local Gun Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="uploads/logos/slide_1769891281_46531752.webp?v=1769891281">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style550c.css?v=1775331880">
+  <style>
+    body { font-family: 'Tajawal', sans-serif; background: #f5f5f5; }
+    .profile-wrapper {
+      max-width: 480px;
+      margin: 60px auto;
+      padding: 0 16px;
+    }
+    .profile-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .profile-avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #32c759;
+      margin-bottom: 14px;
+    }
+    .avatar-placeholder {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #32c759;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+      font-size: 36px;
+      color: white;
+      font-weight: bold;
+    }
+    .profile-name {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 4px;
+    }
+    .profile-email {
+      font-size: 0.92rem;
+      color: #888;
+      margin-bottom: 20px;
+    }
+    .balance-box {
+      background: linear-gradient(135deg, #32c759, #1a9e3f);
+      border-radius: 14px;
+      padding: 18px;
+      color: white;
+      margin-bottom: 24px;
+    }
+    .balance-label {
+      font-size: 0.85rem;
+      opacity: 0.85;
+      margin-bottom: 4px;
+    }
+    .balance-amount {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 0.95rem;
+    }
+    .info-row:last-of-type { border-bottom: none; }
+    .info-label { color: #888; }
+    .info-value { color: #222; font-weight: 600; }
+    .btn-logout {
+      width: 100%;
+      padding: 12px;
+      background: #ff3a30;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-family: 'Tajawal', sans-serif;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background 0.2s;
+    }
+    .btn-logout:hover { background: #d42e25; }
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #32c759;
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .btn-back:hover { color: #1a9e3f; }
+    .loading-text { color: #aaa; font-size: 0.95rem; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<div class="profile-wrapper">
+  <a href="/" class="btn-back">
+    <i class="bi bi-arrow-right"></i> العودة للرئيسية
+  </a>
+
+  <div class="profile-card" id="profileCard">
+    <p class="loading-text">جاري تحميل البيانات...</p>
+  </div>
+</div>
+
+<script>
+async function loadProfile() {
+  try {
+    const res = await fetch('/api/user');
+    const data = await res.json();
+
+    if (!data.user) {
+      window.location.href = '/login';
+      return;
+    }
+
+    const u = data.user;
+    const joinDate = new Date(u.createdAt).toLocaleDateString('ar-EG', {
+      year: 'numeric', month: 'long', day: 'numeric'
+    });
+
+    const avatarHTML = u.avatar
+      ? `<img src="${u.avatar}" class="profile-avatar" alt="صورة الحساب" onerror="this.style.display='none'">`
+      : `<div class="avatar-placeholder">${u.name.charAt(0).toUpperCase()}</div>`;
+
+    document.getElementById('profileCard').innerHTML = `
+      ${avatarHTML}
+      <div class="profile-name">${u.name}</div>
+      <div class="profile-email">${u.email}</div>
+
+      <div class="balance-box">
+        <div class="balance-label">رصيدي</div>
+        <div class="balance-amount">${u.balance.toFixed(2)} <small style="font-size:1rem">د.أ</small></div>
+      </div>
+
+      <div class="info-row">
+        <span class="info-label"><i class="bi bi-person me-1"></i> الاسم</span>
+        <span class="info-value">${u.name}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label"><i class="bi bi-envelope me-1"></i> البريد</span>
+        <span class="info-value">${u.email}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label"><i class="bi bi-calendar me-1"></i> تاريخ التسجيل</span>
+        <span class="info-value">${joinDate}</span>
+      </div>
+
+      <button class="btn-logout" onclick="logout()">
+        <i class="bi bi-box-arrow-left me-1"></i> تسجيل الخروج
+      </button>
+    `;
+  } catch (err) {
+    window.location.href = '/login';
+  }
+}
+
+async function logout() {
+  window.location.href = '/logout';
+}
+
+loadProfile();
+</script>
+
+</body>
+</html>

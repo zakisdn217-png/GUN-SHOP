@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"
+      data-theme="light"
+      data-bs-theme="light">
+
+<!-- Mirrored from js4card.com/register by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 15:36:44 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8"><title>Register | Local Gun Shop</title><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/png" href="uploads/logos/slide_1769891281_46531752.webp?v=1769891281" onerror="this.onerror=null;this.href='assets/imgs/logo.html';"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com/" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&amp;display=swap"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"><link rel="stylesheet" href="assets/css/style550c.css?v=1775331880"><link rel="stylesheet" href="assets/css/dark6427.css?v=1768804980" id="dark-css"disabled="disabled"><style id="db-theme-vars">:root{--bg:#0c0c0c;--c-brand-alt:#32c759;--c-balance-alt:#ff3a30;--c-category-alt:#32c759;--c-product-alt:#32c759;--c-price-alt:#e22400;--cat-cols-desktop:4;--cat-cols-mobile:3;--prod-cols-desktop:4;--prod-cols-mobile:3;--cat-img-ratio:1 / 1;--prod-img-ratio:1 / 1}</style>
+
+</head>
+<body class="auth-page">
+
+<div class="login-box">
+    <a href="index.html" class="close-btn" aria-label="إغلاق">
+        <i class="bi bi-x-lg"></i>
+    </a>
+
+    <a href="index.html" aria-label="الرئيسية">
+        <img src="uploads/logos/slide_1769891281_46531752.webp?v=1769891281" alt="شعار الموقع" class="logo"
+             onerror="this.onerror=null;this.src='assets/imgs/logo.html';">
+    </a>
+
+    <h2 class="login-title">إنشاء حساب جديد</h2>
+
+        
+    
+    <form action="/register" method="post" novalidate>
+        <input type="hidden" name="csrf_token" value="d6af086191e6c66bd85fc92c8192e9671178fcc4f045f8dfe9678e15c57f8afe">
+
+        <div class="row g-2 name-row" style=" padding-bottom: 1rem; ">
+            <div class="col-6">
+                <div class="auth-input">
+                    <input type="text" name="first_name" id="first_name" placeholder="الاسم الأول"
+                           required minlength="2" value="">
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="auth-input">
+                    <input type="text" name="last_name" id="last_name" placeholder="الاسم الأخير"
+                           required minlength="2" value="">
+                </div>
+            </div>
+        </div>
+
+        <div class="auth-input">
+            <input type="text" name="username" id="username" placeholder="اسم المستخدم"
+                   required minlength="3" maxlength="20" pattern="^[A-Za-z0-9]{3,20}$"
+                   value="" autocomplete="off">
+        </div>
+
+        <div class="auth-input">
+            <input type="email" name="email" id="email" placeholder="البريد الإلكتروني"
+                   required value="">
+        </div>
+
+        <div class="auth-input">
+            <input type="password" name="password" id="password"
+                   placeholder="كلمة المرور (8 أحرف على الأقل)"
+                   required minlength="8" autocomplete="new-password">
+        </div>
+
+        <div class="auth-input position-relative">
+            <div id="countryDisplay"
+                 class="country-input country-readonly country-placeholder">
+                اختر البلد            </div>
+
+            <input type="hidden" name="country" id="country" value="">
+
+            <div id="countryDropdown" class="country-dropdown d-none">
+                <div class="country-search-wrapper">
+                    <input type="text" id="country_search"
+                           class="form-control country-search-input"
+                           placeholder="ابحث عن دولتك..." autocomplete="off">
+                </div>
+                <div class="country-options-list">
+                                                                    <div class="country-option"
+                             data-code="AD" data-dial="+376">
+                            أندورا (+376)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AE" data-dial="+971">
+                            الامارات العربية المتحدة (+971)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AF" data-dial="+93">
+                            أفغانستان (+93)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AG" data-dial="+1">
+                            أنتيجوا وبربودا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AI" data-dial="+1">
+                            أنجويلا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AL" data-dial="+355">
+                            ألبانيا (+355)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AM" data-dial="+374">
+                            أرمينيا (+374)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AO" data-dial="+244">
+                            أنجولا (+244)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AQ" data-dial="+672">
+                            القطب الجنوبي (+672)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AR" data-dial="+54">
+                            الأرجنتين (+54)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AS" data-dial="+1">
+                            ساموا الأمريكية (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AT" data-dial="+43">
+                            النمسا (+43)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AU" data-dial="+61">
+                            أستراليا (+61)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AW" data-dial="+297">
+                            آروبا (+297)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AX" data-dial="+358">
+                            جزر أولان (+358)                        </div>
+                                                                    <div class="country-option"
+                             data-code="AZ" data-dial="+994">
+                            أذربيجان (+994)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BA" data-dial="+387">
+                            البوسنة والهرسك (+387)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BB" data-dial="+1">
+                            بربادوس (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BD" data-dial="+880">
+                            بنجلاديش (+880)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BE" data-dial="+32">
+                            بلجيكا (+32)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BF" data-dial="+226">
+                            بوركينا فاسو (+226)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BG" data-dial="+359">
+                            بلغاريا (+359)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BH" data-dial="+973">
+                            البحرين (+973)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BI" data-dial="+257">
+                            بوروندي (+257)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BJ" data-dial="+229">
+                            بنين (+229)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BL" data-dial="+590">
+                            سان بارتيلمي (+590)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BM" data-dial="+1">
+                            برمودا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BN" data-dial="+673">
+                            بروناي (+673)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BO" data-dial="+591">
+                            بوليفيا (+591)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BQ" data-dial="+599">
+                            بونير (+599)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BR" data-dial="+55">
+                            البرازيل (+55)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BS" data-dial="+1">
+                            الباهاما (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BT" data-dial="+975">
+                            بوتان (+975)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BV" data-dial="+47">
+                            جزيرة بوفيه (+47)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BW" data-dial="+267">
+                            بتسوانا (+267)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BY" data-dial="+375">
+                            روسيا البيضاء (+375)                        </div>
+                                                                    <div class="country-option"
+                             data-code="BZ" data-dial="+501">
+                            بليز (+501)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CA" data-dial="+1">
+                            كندا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CC" data-dial="+61">
+                            جزر كوكوس (+61)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CD" data-dial="+243">
+                            جمهورية الكونغو الديمقراطية (+243)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CF" data-dial="+236">
+                            جمهورية افريقيا الوسطى (+236)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CG" data-dial="+242">
+                            الكونغو - برازافيل (+242)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CH" data-dial="+41">
+                            سويسرا (+41)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CI" data-dial="+225">
+                            ساحل العاج (+225)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CK" data-dial="+682">
+                            جزر كوك (+682)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CL" data-dial="+56">
+                            شيلي (+56)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CM" data-dial="+237">
+                            الكاميرون (+237)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CN" data-dial="+86">
+                            الصين (+86)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CO" data-dial="+57">
+                            كولومبيا (+57)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CR" data-dial="+506">
+                            كوستاريكا (+506)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CU" data-dial="+53">
+                            كوبا (+53)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CV" data-dial="+238">
+                            الرأس الأخضر (+238)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CW" data-dial="+599">
+                            كوراساو (+599)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CX" data-dial="+61">
+                            جزيرة الكريسماس (+61)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CY" data-dial="+357">
+                            قبرص (+357)                        </div>
+                                                                    <div class="country-option"
+                             data-code="CZ" data-dial="+420">
+                            جمهورية التشيك (+420)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DE" data-dial="+49">
+                            ألمانيا (+49)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DJ" data-dial="+253">
+                            جيبوتي (+253)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DK" data-dial="+45">
+                            الدانمرك (+45)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DM" data-dial="+1">
+                            دومينيكا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DO" data-dial="+1">
+                            جمهورية الدومينيك (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="DZ" data-dial="+213">
+                            الجزائر (+213)                        </div>
+                                                                    <div class="country-option"
+                             data-code="EC" data-dial="+593">
+                            الاكوادور (+593)                        </div>
+                                                                    <div class="country-option"
+                             data-code="EE" data-dial="+372">
+                            استونيا (+372)                        </div>
+                                                                    <div class="country-option"
+                             data-code="EG" data-dial="+20">
+                            مصر (+20)                        </div>
+                                                                    <div class="country-option"
+                             data-code="EH" data-dial="+212">
+                            الصحراء الغربية (+212)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ER" data-dial="+291">
+                            اريتريا (+291)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ES" data-dial="+34">
+                            أسبانيا (+34)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ET" data-dial="+251">
+                            اثيوبيا (+251)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FI" data-dial="+358">
+                            فنلندا (+358)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FJ" data-dial="+679">
+                            فيجي (+679)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FK" data-dial="+500">
+                            جزر فوكلاند (+500)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FM" data-dial="+691">
+                            ميكرونيزيا (+691)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FO" data-dial="+298">
+                            جزر فارو (+298)                        </div>
+                                                                    <div class="country-option"
+                             data-code="FR" data-dial="+33">
+                            فرنسا (+33)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GA" data-dial="+241">
+                            الجابون (+241)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GB" data-dial="+44">
+                            المملكة المتحدة (+44)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GD" data-dial="+1">
+                            جرينادا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GE" data-dial="+995">
+                            جورجيا (+995)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GF" data-dial="+594">
+                            غويانا (+594)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GG" data-dial="+44">
+                            غيرنزي (+44)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GH" data-dial="+233">
+                            غانا (+233)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GI" data-dial="+350">
+                            جبل طارق (+350)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GL" data-dial="+299">
+                            جرينلاند (+299)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GM" data-dial="+220">
+                            غامبيا (+220)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GN" data-dial="+224">
+                            غينيا (+224)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GP" data-dial="+590">
+                            جوادلوب (+590)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GQ" data-dial="+240">
+                            غينيا الاستوائية (+240)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GR" data-dial="+30">
+                            اليونان (+30)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GS" data-dial="+500">
+                            جورجيا الجنوبية وجزر ساندويتش الجنوبية (+500)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GT" data-dial="+502">
+                            جواتيمالا (+502)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GU" data-dial="+1">
+                            جوام (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GW" data-dial="+245">
+                            غينيا بيساو (+245)                        </div>
+                                                                    <div class="country-option"
+                             data-code="GY" data-dial="+595">
+                            غيانا (+595)                        </div>
+                                                                    <div class="country-option"
+                             data-code="HK" data-dial="+852">
+                            هونج كونج الصينية (+852)                        </div>
+                                                                    <div class="country-option"
+                             data-code="HN" data-dial="+504">
+                            هندوراس (+504)                        </div>
+                                                                    <div class="country-option"
+                             data-code="HR" data-dial="+385">
+                            كرواتيا (+385)                        </div>
+                                                                    <div class="country-option"
+                             data-code="HT" data-dial="+509">
+                            هايتي (+509)                        </div>
+                                                                    <div class="country-option"
+                             data-code="HU" data-dial="+36">
+                            المجر (+36)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ID" data-dial="+62">
+                            اندونيسيا (+62)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IE" data-dial="+353">
+                            أيرلندا (+353)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IL" data-dial="+972">
+                            اسرائيل (+972)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IM" data-dial="+44">
+                            جزيرة مان (+44)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IN" data-dial="+91">
+                            الهند (+91)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IO" data-dial="+246">
+                            المحيط الهندي البريطاني (+246)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IQ" data-dial="+964">
+                            العراق (+964)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IR" data-dial="+98">
+                            ايران (+98)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IS" data-dial="+354">
+                            أيسلندا (+354)                        </div>
+                                                                    <div class="country-option"
+                             data-code="IT" data-dial="+39">
+                            ايطاليا (+39)                        </div>
+                                                                    <div class="country-option"
+                             data-code="JE" data-dial="+44">
+                            جيرسي (+44)                        </div>
+                                                                    <div class="country-option"
+                             data-code="JM" data-dial="+1">
+                            جامايكا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="JO" data-dial="+962">
+                            الأردن (+962)                        </div>
+                                                                    <div class="country-option"
+                             data-code="JP" data-dial="+81">
+                            اليابان (+81)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KE" data-dial="+254">
+                            كينيا (+254)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KG" data-dial="+996">
+                            قرغيزستان (+996)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KH" data-dial="+855">
+                            كمبوديا (+855)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KI" data-dial="+686">
+                            كيريباتي (+686)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KM" data-dial="+269">
+                            جزر القمر (+269)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KN" data-dial="+1">
+                            سانت كيتس ونيفيس (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KP" data-dial="+850">
+                            كوريا الشمالية (+850)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KR" data-dial="+82">
+                            كوريا الجنوبية (+82)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KW" data-dial="+965">
+                            الكويت (+965)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KY" data-dial="+345">
+                            جزر الكايمن (+345)                        </div>
+                                                                    <div class="country-option"
+                             data-code="KZ" data-dial="+7">
+                            كازاخستان (+7)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LA" data-dial="+856">
+                            لاوس (+856)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LB" data-dial="+961">
+                            لبنان (+961)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LC" data-dial="+1">
+                            سانت لوسيا (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LI" data-dial="+423">
+                            ليختنشتاين (+423)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LK" data-dial="+94">
+                            سريلانكا (+94)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LR" data-dial="+231">
+                            ليبيريا (+231)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LS" data-dial="+266">
+                            ليسوتو (+266)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LT" data-dial="+370">
+                            ليتوانيا (+370)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LU" data-dial="+352">
+                            لوكسمبورج (+352)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LV" data-dial="+371">
+                            لاتفيا (+371)                        </div>
+                                                                    <div class="country-option"
+                             data-code="LY" data-dial="+218">
+                            ليبيا (+218)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MA" data-dial="+212">
+                            المغرب (+212)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MC" data-dial="+377">
+                            موناكو (+377)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MD" data-dial="+373">
+                            مولدافيا (+373)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ME" data-dial="+382">
+                            الجبل الأسود (+382)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MF" data-dial="+590">
+                            سانت مارتين (+590)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MG" data-dial="+261">
+                            مدغشقر (+261)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MH" data-dial="+692">
+                            جزر المارشال (+692)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MK" data-dial="+389">
+                            مقدونيا (+389)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ML" data-dial="+223">
+                            مالي (+223)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MM" data-dial="+95">
+                            ميانمار (+95)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MN" data-dial="+976">
+                            منغوليا (+976)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MO" data-dial="+853">
+                            ماكاو الصينية (+853)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MP" data-dial="+1">
+                            جزر ماريانا الشمالية (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MQ" data-dial="+596">
+                            مارتينيك (+596)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MR" data-dial="+222">
+                            موريتانيا (+222)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MS" data-dial="+1">
+                            مونتسرات (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MT" data-dial="+356">
+                            مالطا (+356)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MU" data-dial="+230">
+                            موريشيوس (+230)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MV" data-dial="+960">
+                            جزر الملديف (+960)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MW" data-dial="+265">
+                            ملاوي (+265)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MX" data-dial="+52">
+                            المكسيك (+52)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MY" data-dial="+60">
+                            ماليزيا (+60)                        </div>
+                                                                    <div class="country-option"
+                             data-code="MZ" data-dial="+258">
+                            موزمبيق (+258)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NA" data-dial="+264">
+                            ناميبيا (+264)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NC" data-dial="+687">
+                            كاليدونيا الجديدة (+687)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NE" data-dial="+227">
+                            النيجر (+227)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NF" data-dial="+672">
+                            جزيرة نورفوك (+672)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NG" data-dial="+234">
+                            نيجيريا (+234)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NI" data-dial="+505">
+                            نيكاراجوا (+505)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NL" data-dial="+31">
+                            هولندا (+31)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NO" data-dial="+47">
+                            النرويج (+47)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NP" data-dial="+977">
+                            نيبال (+977)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NR" data-dial="+674">
+                            نورو (+674)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NU" data-dial="+683">
+                            نيوي (+683)                        </div>
+                                                                    <div class="country-option"
+                             data-code="NZ" data-dial="+64">
+                            نيوزيلاندا (+64)                        </div>
+                                                                    <div class="country-option"
+                             data-code="OM" data-dial="+968">
+                            عمان (+968)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PA" data-dial="+507">
+                            بنما (+507)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PE" data-dial="+51">
+                            بيرو (+51)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PF" data-dial="+689">
+                            بولينيزيا الفرنسية (+689)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PG" data-dial="+675">
+                            بابوا غينيا الجديدة (+675)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PH" data-dial="+63">
+                            الفيلبين (+63)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PK" data-dial="+92">
+                            باكستان (+92)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PL" data-dial="+48">
+                            بولندا (+48)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PM" data-dial="+508">
+                            سانت بيير وميكولون (+508)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PN" data-dial="+872">
+                            بتكايرن (+872)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PR" data-dial="+1">
+                            بورتوريكو (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PS" data-dial="+970">
+                            فلسطين (+970)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PT" data-dial="+351">
+                            البرتغال (+351)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PW" data-dial="+680">
+                            بالاو (+680)                        </div>
+                                                                    <div class="country-option"
+                             data-code="PY" data-dial="+595">
+                            باراجواي (+595)                        </div>
+                                                                    <div class="country-option"
+                             data-code="QA" data-dial="+974">
+                            قطر (+974)                        </div>
+                                                                    <div class="country-option"
+                             data-code="RE" data-dial="+262">
+                            روينيون (+262)                        </div>
+                                                                    <div class="country-option"
+                             data-code="RO" data-dial="+40">
+                            رومانيا (+40)                        </div>
+                                                                    <div class="country-option"
+                             data-code="RS" data-dial="+381">
+                            صربيا (+381)                        </div>
+                                                                    <div class="country-option"
+                             data-code="RU" data-dial="+7">
+                            روسيا (+7)                        </div>
+                                                                    <div class="country-option"
+                             data-code="RW" data-dial="+250">
+                            رواندا (+250)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SA" data-dial="+966">
+                            المملكة العربية السعودية (+966)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SB" data-dial="+677">
+                            جزر سليمان (+677)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SC" data-dial="+248">
+                            سيشل (+248)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SD" data-dial="+249">
+                            السودان (+249)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SE" data-dial="+46">
+                            السويد (+46)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SG" data-dial="+65">
+                            سنغافورة (+65)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SH" data-dial="+290">
+                            سانت هيلنا (+290)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SI" data-dial="+386">
+                            سلوفينيا (+386)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SJ" data-dial="+47">
+                            سفالبارد وجان مايان (+47)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SK" data-dial="+421">
+                            سلوفاكيا (+421)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SL" data-dial="+232">
+                            سيراليون (+232)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SM" data-dial="+378">
+                            سان مارينو (+378)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SN" data-dial="+221">
+                            السنغال (+221)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SO" data-dial="+252">
+                            الصومال (+252)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SR" data-dial="+597">
+                            سورينام (+597)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SS" data-dial="+211">
+                            جنوب السودان (+211)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ST" data-dial="+239">
+                            ساو تومي وبرينسيبي (+239)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SV" data-dial="+503">
+                            السلفادور (+503)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SX" data-dial="+1">
+                            سينت مارتن (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SY" data-dial="+963">
+                            سوريا (+963)                        </div>
+                                                                    <div class="country-option"
+                             data-code="SZ" data-dial="+268">
+                            سوازيلاند (+268)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TC" data-dial="+1">
+                            جزر الترك وجايكوس (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TD" data-dial="+235">
+                            تشاد (+235)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TF" data-dial="+262">
+                            المقاطعات الجنوبية الفرنسية (+262)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TG" data-dial="+228">
+                            توجو (+228)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TH" data-dial="+66">
+                            تايلند (+66)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TJ" data-dial="+992">
+                            طاجكستان (+992)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TK" data-dial="+690">
+                            توكيلو (+690)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TL" data-dial="+670">
+                            تيمور الشرقية (+670)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TM" data-dial="+993">
+                            تركمانستان (+993)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TN" data-dial="+216">
+                            تونس (+216)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TO" data-dial="+676">
+                            تونجا (+676)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TR" data-dial="+90">
+                            تركيا (+90)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TT" data-dial="+1">
+                            ترينيداد وتوباغو (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TV" data-dial="+688">
+                            توفالو (+688)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TW" data-dial="+886">
+                            تايوان (+886)                        </div>
+                                                                    <div class="country-option"
+                             data-code="TZ" data-dial="+255">
+                            تانزانيا (+255)                        </div>
+                                                                    <div class="country-option"
+                             data-code="UA" data-dial="+380">
+                            أوكرانيا (+380)                        </div>
+                                                                    <div class="country-option"
+                             data-code="UG" data-dial="+256">
+                            أوغندا (+256)                        </div>
+                                                                    <div class="country-option"
+                             data-code="US" data-dial="+1">
+                            الولايات المتحدة الأمريكية (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="UY" data-dial="+598">
+                            أورجواي (+598)                        </div>
+                                                                    <div class="country-option"
+                             data-code="UZ" data-dial="+998">
+                            أوزبكستان (+998)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VA" data-dial="+379">
+                            الفاتيكان (+379)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VC" data-dial="+1">
+                            سانت فنسنت وغرنادين (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VE" data-dial="+58">
+                            فنزويلا (+58)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VG" data-dial="+1">
+                            جزر فرجين البريطانية (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VI" data-dial="+1">
+                            جزر فرجين الأمريكية (+1)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VN" data-dial="+84">
+                            فيتنام (+84)                        </div>
+                                                                    <div class="country-option"
+                             data-code="VU" data-dial="+678">
+                            فانواتو (+678)                        </div>
+                                                                    <div class="country-option"
+                             data-code="WF" data-dial="+681">
+                            جزر والس وفوتونا (+681)                        </div>
+                                                                    <div class="country-option"
+                             data-code="WS" data-dial="+685">
+                            ساموا (+685)                        </div>
+                                                                    <div class="country-option"
+                             data-code="XK" data-dial="+383">
+                            كوسوفو (+383)                        </div>
+                                                                    <div class="country-option"
+                             data-code="YE" data-dial="+967">
+                            اليمن (+967)                        </div>
+                                                                    <div class="country-option"
+                             data-code="YT" data-dial="+262">
+                            مايوت (+262)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ZA" data-dial="+27">
+                            جمهورية جنوب افريقيا (+27)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ZM" data-dial="+260">
+                            زامبيا (+260)                        </div>
+                                                                    <div class="country-option"
+                             data-code="ZW" data-dial="+263">
+                            زيمبابوي (+263)                        </div>
+                                    </div>
+            </div>
+        </div><div class="auth-input"><input type="text" name="phone" id="phone" placeholder="رقم الهاتف" required value="" data-prefix=""></div><button type="submit" class="btn btn-login-main">إنشاء حساب</button><div class="auth-divider"><span>او</span></div><div class="auth-links"><a href="login.html" class="register-link">لديك حساب؟ <span>سجّل الدخول الآن</span></a></div></form></div><script src="_web/m2injsi89wi2ec4e.js?v=1768804869"></script><script>!function(){let t=document.getElementById("countryDropdown"),e=document.getElementById("country"),n=document.getElementById("countryDisplay"),l=document.getElementById("country_search"),i=document.getElementById("phone");if(!t||!e||!n||!i)return;let c=t.querySelector(".country-options-list"),o=i.getAttribute("data-prefix")||"";function a(){if(o&&i.selectionStart<o.length)try{i.setSelectionRange(o.length,o.length)}catch(t){}}function r(e){let n=(e||"").toLowerCase().trim(),l=c.querySelectorAll(".country-option");l.forEach(function(t){let e=(t.textContent||"").toLowerCase(),l=!n||-1!==e.indexOf(n);t.classList.toggle("d-none",!l)}),t.scrollTop=0}function s(){t.classList.add("d-none"),t.classList.remove("show")}!function t(){if(!o)return;let e=i.value||"";if(e){if(!e.startsWith(o)){let n=e.replace(/[^\d]/g,"");i.value=o+n}try{i.setSelectionRange(i.value.length,i.value.length)}catch(l){}}}(),n.addEventListener("click",function(e){e.preventDefault(),t.classList.contains("d-none")?(t.classList.remove("d-none"),t.classList.add("show"),l&&(r(l.value),setTimeout(()=>l.focus(),0))):s()}),c.addEventListener("click",function(t){let a=t.target.closest(".country-option");a&&(function t(a){if(!a)return;let s=a.getAttribute("data-code"),u=a.getAttribute("data-dial")||"",d=(a.textContent||"").trim();e.value=s,n.textContent=d,n.classList.remove("country-placeholder"),l&&(l.value="",r("")),c.querySelectorAll(".country-option").forEach(function(t){t.classList.toggle("active",t===a),t.classList.remove("d-none")}),function t(e){if(!e)return;let n=i.value||"",l="";l=o&&n.startsWith(o)?n.slice(o.length):n.startsWith(e)?n.slice(e.length):n.replace(/[^\d]/g,""),o=e,i.setAttribute("data-prefix",o),i.value=o+l,i.focus();try{i.setSelectionRange(i.value.length,i.value.length)}catch(c){}}(u)}(a),s())}),l&&l.addEventListener("input",function(){r(this.value)}),document.addEventListener("click",function(e){t.contains(e.target)||e.target===n||s()}),i.addEventListener("keydown",function t(e){if(!o)return;let n=i.selectionStart,l=i.selectionEnd,c=e.key;if("Backspace"===c&&n<=o.length||"Delete"===c&&n<o.length&&l<=o.length){e.preventDefault();try{i.setSelectionRange(o.length,o.length)}catch(a){}}}),i.addEventListener("input",function t(){if(o&&!i.value.startsWith(o)){let e=i.value.replace(/[^\d]/g,"");i.value=o+e}}),i.addEventListener("click",a),i.addEventListener("focus",a)}();</script></body>
+<!-- Mirrored from js4card.com/register by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 15:36:44 GMT -->
+</html>
